@@ -4,6 +4,14 @@ Easily fix startup crashes and instant Crash-to-Desktop (CTD) issues in **The Se
 
 ---
 
+## 🛑 Why the Game Crashed (Root Cause)
+* **Display Mode Conflict:** Fullscreen and windowed settings were set to conflicting values.
+* **Corrupted Refresh Rate:** Invalid Hz numerators (e.g. 239757 Hz) broke screen initialization.
+* **Disabled Autodetect:** Hardware autodetection was disabled, forcing corrupted values.
+* **DirectX & Buffer Mismatch:** Invalid DX12 and buffer flags caused instant crashes to desktop.
+
+---
+
 ## 🚀 How to Fix (Simple 3-Step Guide)
 
 ### Step 1: Download the File
@@ -24,15 +32,5 @@ Download the fixed [`state.cfg`](state.cfg) file from this repository.
 
 ---
 
-## ❓ What Does This Fix Do?
-
-This pre-configured `state.cfg` fixes common bugs caused by corrupted game settings:
-* Fixes broken refresh rate values (prevents display initialization crashes).
-* Resolves conflicting Fullscreen and Windowed mode settings.
-* Re-enables automatic hardware autodetection.
-* Optimizes DirectX 12 stability settings.
-
----
-
-## 📄 License
-MIT License - Feel free to share and use!
+## 📄 License & Disclaimer
+This is a free community-made configuration fix and guide. *The Settlers: New Allies* is a trademark of Ubisoft. Free for public use.
